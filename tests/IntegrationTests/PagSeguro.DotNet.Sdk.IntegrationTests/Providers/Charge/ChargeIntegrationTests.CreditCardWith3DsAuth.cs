@@ -116,8 +116,8 @@ namespace PagSeguro.DotNet.Sdk.IntegrationTests.Providers.Charge
             result.PaymentMethod.AuthenticationMethod.Cavv.Should().Be(authenticationMethodRequest.Cavv);
             result.PaymentMethod.AuthenticationMethod.Status.Should().Be("AUTHENTICATED");
             result.PaymentMethod.AuthenticationMethod.Xid.Should().Be(authenticationMethodRequest.Xid);
-            result.PaymentMethod.AuthenticationMethod.Version.Should().BeNull();
-            result.PaymentMethod.AuthenticationMethod.DstransId.Should().BeNull();
+            result.PaymentMethod.AuthenticationMethod.Version.Should().Be(authenticationMethodRequest.Version);
+            result.PaymentMethod.AuthenticationMethod.DstransId.Should().Be(authenticationMethodRequest.DstransId);
         }
     }
 }
