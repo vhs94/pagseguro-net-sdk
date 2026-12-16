@@ -28,7 +28,6 @@ app.MapGet("/public-key", async ([FromServices] IPagSeguroClient pagSeguroClient
         .ForPublicKey()
         .GetAsync();
     return publicKey;
-})
-.WithOpenApi();
+});
 
 await app.RunAsync();
